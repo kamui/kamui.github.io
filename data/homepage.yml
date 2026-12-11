@@ -129,6 +129,8 @@ projects:
       links:
         - text: "Chrome Web Store"
           URL: "https://chromewebstore.google.com/detail/polished-hacker-news/cnpddmnegjilglmonidfbjflhfhahepg"
+        - text: "Firefox Add-ons"
+          URL: "https://addons.mozilla.org/en-US/firefox/addon/polished-hacker-news/"
         - text: "GitHub"
           URL: "https://github.com/kamui/polished-hacker-news"
 

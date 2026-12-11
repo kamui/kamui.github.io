@@ -108,6 +108,30 @@ projects:
         - text: "GitHub"
           URL: "https://github.com/kamui/code-review-bench"
 
+    - name: "Shortlister"
+      duration: "Nov 2026 - Present"
+      ja: "ショートリスター"
+      kind: "Browser extension"
+      blurb: "Hides sponsored and poorly rated Amazon results, adjusting the rating cutoff for each search."
+      links:
+        - text: "Chrome Web Store"
+          URL: "https://chromewebstore.google.com/detail/shortlister-amazon-search/ojcidpdcbnbbongnhenlnmgjjlagfnag"
+        - text: "Firefox Add-ons"
+          URL: "https://addons.mozilla.org/addon/shortlister/"
+        - text: "GitHub"
+          URL: "https://github.com/kamui/shortlister"
+
+    - name: "Polished Hacker News"
+      duration: "Nov 2026 - Present"
+      ja: "ポリッシュド・ハッカーニュース"
+      kind: "Browser extension"
+      blurb: "Adds dark themes and thread guides to Hacker News, dims stories you’ve read and marks new comments since your last visit."
+      links:
+        - text: "Chrome Web Store"
+          URL: "https://chromewebstore.google.com/detail/polished-hacker-news/cnpddmnegjilglmonidfbjflhfhahepg"
+        - text: "GitHub"
+          URL: "https://github.com/kamui/polished-hacker-news"
+
 about:
   title: "Liner Notes"
   notes:
